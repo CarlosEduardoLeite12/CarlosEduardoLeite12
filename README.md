@@ -1,4 +1,9 @@
-## Hi there 👋
+# Olá, sou o Carlos Eduardo
+Técnico em Informática, com experiência em suporte técnico N1.
+
+- Projeto principal: MTL – Saúde (TCC), monitoramento de cargas refrigeradas
+- Tecnologias: PHP, MySQL, JavaScript, Java (Android), C++ (ESP32)
+- Contato: linkedin.com/in/seu-link
 
 <!--
 **CarlosEduardoLeite12/CarlosEduardoLeite12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
